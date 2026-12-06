@@ -3,12 +3,7 @@
   <img src="./assets/banner.gif" width="100%" height="100" />
 </p> -->
 <h1 align="center">
-  "Some people when confronted with a problem think,
-  <br>
-  'I know, I'll use regular expressions.'
-  <br>
-  Now they have two problems."
-  <br><br>
+  "hehe"
 </h1>
 
 <div align="center">
