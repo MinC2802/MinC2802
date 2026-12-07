@@ -29,9 +29,9 @@ me = Min()
 
 ### Currently Learning:
 
-- Django - React - Node.js
-- PHP - C# - C++ - Kotlin 
-- Firebase - Vercel - MongoDB
+- Django - Node.js
+-  C# - C++ 
+- Kubernetes - MongoDB
 
 </td>
 <td width="52%" valign="top">
@@ -44,7 +44,8 @@ me = Min()
   <img src="https://skillicons.dev/icons?i=python,java,html,css,js,postgres,mysql" />
 </p>
 
-Python · Java · HTML · CSS · Javascript · PostgreSQL · MySQL
+Python · Java · HTML · CSS · Javascript · PostgreSQL · MySQL 
+Others: Kotlin, React, Firebase, Vercel, Supabase
 
 **Frameworks & Tools**
 
