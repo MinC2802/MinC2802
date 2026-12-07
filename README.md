@@ -63,7 +63,7 @@ Spring Boot · Thymeleaf
 
 ### Currently Working On:
 
-Quiz Platform (React and Python)
+-
 
 ### Find Me:
 
